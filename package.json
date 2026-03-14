@@ -1,0 +1,12 @@
+{
+  "name": "node-git-example",
+  "version": "1.0.0",
+  "description": "A simple Node.js example project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cowsay": "^1.6.0"
+  }
+}
